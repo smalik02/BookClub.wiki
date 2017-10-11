@@ -1,1 +1,1 @@
-![Initial Markups](https://github.com/smalik02/BookClub/tree/images/Initial.png)
+![Initial Markups](https://github.com/smalik02/BookClub/blob/images/Initial.png)
