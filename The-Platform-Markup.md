@@ -1,1 +1,1 @@
-![](https://github.com/smalik02/BookClub/blob/images/images/the_platform.png)
+![The Platform](https://github.com/smalik02/BookClub/blob/images/images/The_Platform.png)
