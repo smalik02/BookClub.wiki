@@ -1,0 +1,1 @@
+![](https://github.com/smalik02/BookClub/blob/images/images/the_platform.png)
