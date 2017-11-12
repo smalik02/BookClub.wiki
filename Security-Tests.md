@@ -1,7 +1,7 @@
 ### Lint
 * We ran lint and received numerous warnings and one error. The error was related to inconsistent gradle versions for different app support features
 * The error was specifically highlighting two different places for the bug. Examples include com.android.support:support-v4:24.0.0 and com.android.support:animated-vector-drawable:23.4.0
-** We went through hidden folders and changed all of them to API 23. But the bug is still present
+* We went through hidden folders and changed all of them to API 23. But the bug is still present
 * We plan on correcting these versions as we keep working on the app
 * Also, this bug is not necessarily our bug since we have never edited animated-vector-drawable file
 * The other warnings were improved. We will update the borderless button soon because we are trying to get a good UI (color schema, etc) done together
