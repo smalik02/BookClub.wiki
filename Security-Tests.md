@@ -6,3 +6,5 @@
 * Also, this bug is not necessarily our bug since we have never edited animated-vector-drawable file
 * The other warnings were improved. We will update the borderless button soon because we are trying to get a good UI (color schema, etc) done together
 * Since we do not have our logo yet, so we did not remove the firebase's standard picture yet
+
+* Overall, lint was a very helpful tool because it gave a basic breakdown of different warnings. However, it only looks them from a functional aspect. Security is not necessarily tackled by lint. We are planning on using warnings to improve the UI because it highlighted the borderless features, unused resources, TextView internationalization, and using left/right instead of start/end attributes. In our opinion, lint made us appreciate Android Studio a little bit more as we got a nice overview of our warnings and errors, along with recommendations and explanations. However, since our error was related to android studio itself, we again realized the pain of mobile development. 
