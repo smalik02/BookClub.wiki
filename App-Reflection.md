@@ -9,11 +9,16 @@
 * We learned how to parse xml responses from Amazon Reviews and Associates API
 * We understood how Override functions work for Fragments and how to connect them with the activities
 
-### Profession Learning Objectives
-*
+### Professional Learning Objectives
+* We learned how to plan out in phases how to achieve a final objective, launching our mobile application.
+* We learned how to deal with both anticipated and unanticipated problems during development.
+* We learned how to identify possible future issues with software development and act accordingly to try to mitigate them.
+* We realized how difficult it can be to work with Android Studio, and how important it can be to stay calm and rational when unanticipated issues, such as API authentication and layout bugs, occur.
 
 ### Improvements for Ming
-* 
+* While peer review was helpful, it would have been more useful to have more input from Ming on our application during the development process. This includes more initial guidance as well, in the beginning of the semester. Approximately 85% of our time developing the app was spent authenticating APIs and fixing bugs. Perhaps with more initial guidance, this time would have been reduced.
+* While there are deadlines for each step in the development process, it was somewhat unclear exactly when portions would be due. It would be useful in the future for Ming to have both suggested and official deadlines to avoid this issue. For instance, the suggested deadline for launching an app could be November 17th, while the official due date could be December 1st. This would allow teams to aim for a specific deadline, while also ensuring that enough time is allotted to fix bugs. More practically, Shehryar and I completed our MVP around Thanksgiving, but elected to add more features to it before officially launching it.
+* Some of the bugs that we had during development can only really be fixed by updating from version 23.0.0 to version 26.0.0 of Android. It often took many days for us to figure this out, as we tried implementing many possible solutions before realizing this. In the future, it would be better to choose a more recent version of Android. While this could perhaps preclude more users from downloading our applications, it would make the development and debugging process easier.
 
 ### Mistakes and How to Further Improve the Experience
 * Understand that mobile development is going to be far worse than we originally thought
