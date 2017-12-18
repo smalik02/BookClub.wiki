@@ -4,7 +4,7 @@
 * We gained an understanding of how to change gradle versions and sdk compile versions, and also understand how that impacts different types of libraries the app uses
 * We were able to deploy a local database for the users using Realm
 * We used recyclerview to implement Realm, which required to us to build few adapters to handle view updates from creating new books and deleting current books
-* We combined the recyclerview with Fragment layouts, which allowed to program async tasks (such as pulling book recommendations from the web and delete items from realm database)
+* We combined the recyclerview with Fragment layouts, which allowed us to program async tasks (such as pulling book recommendations from the web and deleting items from realm database)
 * We implemented a webview in one of the tabs, which required us to handle SSL errors for secure connections
 * We learned how to parse xml responses from Amazon Reviews and Associates API
 * We understood how Override functions work for Fragments and how to connect them with the activities
